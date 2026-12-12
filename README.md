@@ -1,7 +1,5 @@
-<h1 align="center">Deepak Kumar</h1>
- 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Blockchain+%26+Smart+Contract+Developer;Backend+%26+API+Engineering;Cloud+%26+DevOps" alt="Full Stack | Blockchain | Backend | DevOps" />
+  <img src="./assets/profile-banner.gif" width="960" alt="Deepak Kumar | Full Stack and Blockchain Engineer. Animated portrait with moving typography." />
 </p>
 
 <p align="center">
