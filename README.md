@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/profile-word-cloud.gif" width="960" alt="Portrait of Deepak Kumar with an animated word cloud: Full Stack, Backend and APIs, Blockchain and Smart Contracts, Cloud and DevOps." />
+  <img src="./assets/profile-silver.gif" width="1000" alt="Deepak Kumar, full-stack and blockchain engineer in Agra, India. APIs, smart contracts, and the systems that run them." />
 </p>
 
 <p align="center">
-  <a href="https://deepakkumar-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/deepakkumar2244"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:kumar041232@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://deepakkumar-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-353535?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/deepakkumar2244"><img src="https://img.shields.io/badge/LinkedIn-353535?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:kumar041232@gmail.com"><img src="https://img.shields.io/badge/Email-353535?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -109,14 +109,14 @@ I'm a Full Stack and Blockchain Developer at **Kriti Digital Solutions**, based 
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=deepakkumar182002&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepakkumar182002&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=deepakkumar2244&show_icons=true&theme=dark&bg_color=1b1b1b&title_color=eeeeee&text_color=cccccc&icon_color=bbbbbb&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepakkumar2244&layout=compact&theme=dark&bg_color=1b1b1b&title_color=eeeeee&text_color=cccccc&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=deepakkumar182002&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=deepakkumar2244&theme=dark&background=1b1b1b&ring=cccccc&fire=cccccc&currStreakLabel=eeeeee&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=deepakkumar182002&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=deepakkumar2244&label=Profile%20Views&color=575757&style=flat" alt="Profile views" />
 </p>
