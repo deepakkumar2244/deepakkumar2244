@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-skills.gif" width="960" alt="Portrait of Deepak Kumar with scrolling skills: Full Stack, Backend and APIs, Blockchain and Smart Contracts, Cloud and DevOps." />
+  <img src="./assets/profile-word-cloud.gif" width="960" alt="Portrait of Deepak Kumar with an animated word cloud: Full Stack, Backend and APIs, Blockchain and Smart Contracts, Cloud and DevOps." />
 </p>
 
 <p align="center">
