@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.gif" width="960" alt="Deepak Kumar | Full Stack and Blockchain Engineer. Animated portrait with moving typography." />
+  <img src="./assets/profile-skills.gif" width="960" alt="Portrait of Deepak Kumar with scrolling skills: Full Stack, Backend and APIs, Blockchain and Smart Contracts, Cloud and DevOps." />
 </p>
 
 <p align="center">
