@@ -20,17 +20,19 @@ I'm a full-stack and blockchain developer at **Kriti Digital Solutions**, based 
 
 ## Tech Stack
 
-| Module | Technologies |
+| Area | Technologies |
 | :--- | :--- |
-| `01` **Languages** | JavaScript · TypeScript · Solidity · HTML · CSS |
-| `02` **Blockchain** | Solidity · EVM · Ethers.js · Foundry · OpenZeppelin · BNB Chain |
-| `03` **Frontend** | React · Next.js · Vite · Tailwind CSS · Bootstrap |
-| `04` **Backend** | Node.js · Express · Redis |
-| `05` **Databases** | MongoDB · MySQL · Firebase |
-| `06` **Cloud & DevOps** | Docker · AWS · Linux · Nginx · GitHub Actions · Vercel |
-| `07` **Tools** | Git · GitHub · Postman · VS Code · Figma |
+| `01` **Languages** | `JavaScript` `TypeScript` `Solidity` `HTML` `CSS` |
+| `02` **Blockchain** | `Solidity` `EVM` `Ethers.js` `Foundry` `OpenZeppelin` `BNB Chain` |
+| `03` **Frontend** | `React` `Next.js` `Vite` `Tailwind CSS` `Bootstrap` |
+| `04` **Backend** | `Node.js` `Express` `Redis` |
+| `05` **Databases** | `MongoDB` `MySQL` `Firebase` |
+| `06` **Cloud & DevOps** | `Docker` `AWS` `Linux` `Nginx` `GitHub Actions` `Vercel` |
+| `07` **Tools** | `Git` `GitHub` `Postman` `VS Code` `Figma` |
 
 ## What I Build
+
+> **Architecture → Smart Contracts → APIs → Frontend → Deployment**
 
 1. **Architecture:** System design and database schema.
 2. **Smart contracts:** Solidity, EVM, and Foundry.
@@ -40,19 +42,25 @@ I'm a full-stack and blockchain developer at **Kriti Digital Solutions**, based 
 
 ## Featured Projects
 
-### HorizonCapWorld
+### `01` HorizonCapWorld
+
+*FinTech · Blockchain*
 
 USDT (BEP-20) investment platform on BNB Smart Chain with per-user deposit forwarder contracts, an on-chain payout pool, multi-level referral commissions, and an admin panel.
 
 `Solidity` `Foundry` `OpenZeppelin` `Ethers.js` `React` `Node.js` `MongoDB` `Redis`
 
-### CatchAndWatch
+### `02` CatchAndWatch
+
+*OTT · Social*
 
 Video streaming and social platform with creator content, real-time chat, notifications, subscriptions, and creator monetization.
 
 `React` `Node.js` `Express` `Socket.IO` `MongoDB` `JWT`
 
-### Multi-Vendor E-Commerce
+### `03` Multi-Vendor E-Commerce
+
+*Commerce · Marketplace*
 
 Marketplace with vendor onboarding, commissions, delivery charges, revenue tracking, and Razorpay payments.
 
